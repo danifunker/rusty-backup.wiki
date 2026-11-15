@@ -8,9 +8,10 @@ The full Rusty Backup app (Backup, Restore, Inspect, Convert, Archives, Commande
 - [G3 - ppc750](https://github.com/danifunker/rusty-backup/releases/download/v2026-11-15-13-19/Rusty-Backup-Cocoa-macos-ppc-g3-2026-11-15-13-19.dmg) - runs on any PowerPC Mac (G3, G4 or G5)
 - [G4 - ppc7400](https://github.com/danifunker/rusty-backup/releases/download/v2026-11-15-13-19/Rusty-Backup-Cocoa-macos-ppc-g4-2026-11-15-13-19.dmg) - G4 or G5 only (uses AltiVec)
 
-Tested on a dual G5 running Leopard 10.5.8. Not yet supported on Tiger (10.4). On PowerPC it works on disk image files; physical drives are not listed. Like the 10.7 app, it has no CHD, optical disc or update-check support.
+Built for Tiger (10.4) and Leopard (10.5): everything it needs is inside the app, with no MacPorts or other installs. Tested on a dual G5 running Leopard 10.5.8; Tiger has not been tested yet. On PowerPC it works on disk image files; physical drives are not listed. Like the 10.7 app, it has no CHD, optical disc or update-check support.
 
-## rb-cli (command line), v2026-08-03-02-59
-- [G3 - ppc750](https://github.com/danifunker/rusty-backup/releases/download/v2026-08-03-02-59/rb-cli-ppc-g3.tar.gz)
-- [G4 - ppc7400](https://github.com/danifunker/rusty-backup/releases/download/v2026-08-03-02-59/rb-cli-ppc-g4.tar.gz)
-- [G5 - ppc970](https://github.com/danifunker/rusty-backup/releases/download/v2026-08-03-02-59/rb-cli-ppc-g5.tar.gz)
+## rb-cli (command line), v2026-11-15-13-19
+Unpack and run `./rb-cli` from the folder; no install step.
+- [G3 - ppc750](https://github.com/danifunker/rusty-backup/releases/download/v2026-11-15-13-19/rb-cli-ppc-g3.tar.gz)
+- [G4 - ppc7400](https://github.com/danifunker/rusty-backup/releases/download/v2026-11-15-13-19/rb-cli-ppc-g4.tar.gz)
+- [G5 - ppc970](https://github.com/danifunker/rusty-backup/releases/download/v2026-08-03-02-59/rb-cli-ppc-g5.tar.gz) (v2026-08-03-02-59 build; a new one is on the way)
