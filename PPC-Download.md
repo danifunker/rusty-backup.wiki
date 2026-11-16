@@ -14,4 +14,4 @@ Built for Tiger (10.4) and Leopard (10.5): everything it needs is inside the app
 Unpack and run `./rb-cli` from the folder; no install step.
 - [G3 - ppc750](https://github.com/danifunker/rusty-backup/releases/download/v2026-11-15-13-19/rb-cli-ppc-g3.tar.gz)
 - [G4 - ppc7400](https://github.com/danifunker/rusty-backup/releases/download/v2026-11-15-13-19/rb-cli-ppc-g4.tar.gz)
-- [G5 - ppc970](https://github.com/danifunker/rusty-backup/releases/download/v2026-08-03-02-59/rb-cli-ppc-g5.tar.gz) (v2026-08-03-02-59 build; a new one is on the way)
+- [G5 - ppc970](https://github.com/danifunker/rusty-backup/releases/download/v2026-11-15-21-35/rb-cli-ppc-g5.tar.gz) (built 2026-11-15, attached to v2026-11-15-21-35)
